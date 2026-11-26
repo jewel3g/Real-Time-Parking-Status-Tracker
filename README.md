@@ -37,3 +37,9 @@ A smart parking solution that detects available parking spaces using ultrasonic 
 
 ## License
 This project is licensed under the MIT License.
+
+## Engineering context and validation
+
+Validate ultrasonic sensor spacing, cloud credentials and offline behavior.
+
+[Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
