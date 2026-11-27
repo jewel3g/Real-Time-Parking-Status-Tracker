@@ -43,3 +43,7 @@ This project is licensed under the MIT License.
 Validate ultrasonic sensor spacing, cloud credentials and offline behavior.
 
 [Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
+
+## Proposed occupancy sensing validation
+
+Define the occupancy state machine, sensor thresholds, hysteresis and debounce. Test adjacent-space interference, sensor occlusion, communication outages and stale status handling. Record detection latency and false occupancy rates using labeled reference events.
